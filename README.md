@@ -20,7 +20,11 @@ change across educational levels in Japan?
 
 ## Data Source
 
-All Japan Band Association (AJBA) – 2025 Survey Report
+[All Japan Band Association (AJBA) – 2025 Survey Report](https://www.ajba.or.jp/00ajba/survey/2025/)
+
+The analysis is based on publicly available survey data
+published by the AJBA. Selected data was extracted,
+translated and processed for this independent portfolio project.
 
 ## Tools Used
 
